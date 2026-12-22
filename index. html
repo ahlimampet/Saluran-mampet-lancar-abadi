@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saluran Mampet Lancar Abadi | Sedot WC 24 Jam</title>
+<meta name="description" content="Jasa sedot WC dan saluran mampet 24 jam di Tasikmalaya, Ciamis, Banjar dan Pangandaran. Hubungi Saluran Mampet Lancar Abadi.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#243044;line-height:1.6}
+header{background:#073b32;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:10px}
+header strong{font-size:18px}
+nav a{color:white;text-decoration:none;margin-left:12px;font-size:13px}
+.hero{background:linear-gradient(120deg,#073b32ee,#087d62dd),url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=1200') center/cover;color:white;text-align:center;padding:75px 20px}
+.hero h1{font-size:34px;line-height:1.2;margin:0 0 15px}
+.hero p{font-size:17px}
+.btn{display:inline-block;background:#16a34a;color:white;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px}
+section{padding:48px 6%;text-align:center}
+h2{color:#075b48;font-size:27px}
+.services,.gallery,.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:25px}
+.card{background:#f2f8f5;border-radius:14px;padding:22px;text-align:center;box-shadow:0 3px 12px #00000010}
+.card .emoji{font-size:45px}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:10px}
+.card h3{color:#075b48}
+.about{background:#eef7f2}
+.contact{background:#073b32;color:white}
+.contact h2{color:white}
+footer{background:#052b25;color:white;text-align:center;padding:18px;font-size:13px}
+.float{position:fixed;right:16px;bottom:18px;background:#16a34a;color:white;padding:13px 18px;border-radius:35px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0005;z-index:10}
+@media(max-width:600px){header{flex-wrap:wrap}nav{width:100%}.hero h1{font-size:29px}}
+</style>
+</head>
+<body>
+<header>
+<strong>🚛 LANCAR ABADI</strong>
+<nav>
+<a href="#layanan">Layanan</a>
+<a href="#galeri">Galeri</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>SEDOT WC & SALURAN MAMPET</h1>
+<p>Solusi cepat, bersih dan terpercaya untuk masalah saluran air dan WC Anda.</p>
+<p><b>SIAP MELAYANI 24 JAM</b></p>
+<a class="btn" href="https://wa.me/6285721790369?text=Halo%20Lancar%20Abadi%2C%20saya%20ingin%20memesan%20jasa.">☎ PESAN SEKARANG</a>
+</div>
+
+<section id="layanan">
+<h2>Layanan Kami</h2>
+<p>Berbagai solusi untuk kebutuhan saluran dan sanitasi Anda.</p>
+<div class="services">
+<div class="card"><div class="emoji">🚛</div><h3>Jasa Sedot WC</h3><p>Membantu mengatasi WC penuh dan septic tank yang bermasalah.</p></div>
+<div class="card"><div class="emoji">🔧</div><h3>Saluran Mampet</h3><p>Pembersihan saluran kamar mandi, dapur dan pembuangan air.</p></div>
+<div class="card"><div class="emoji">⚙️</div><h3>Pembersihan Pipa</h3><p>Menggunakan peralatan pembersih saluran untuk membantu melancarkan aliran.</p></div>
+<div class="card"><div class="emoji">🚿</div><h3>Perbaikan Saluran</h3><p>Bantuan perbaikan saluran air dan masalah pembuangan.</p></div>
+</div>
+</section>
+
+<section class="about">
+<h2>Mengapa Memilih Kami?</h2>
+<div class="services">
+<div class="card"><div class="emoji">⏰</div><h3>24 Jam</h3><p>Siap menerima panggilan setiap hari.</p></div>
+<div class="card"><div class="emoji">🛠️</div><h3>Peralatan Kerja</h3><p>Didukung peralatan untuk menangani berbagai masalah saluran.</p></div>
+<div class="card"><div class="emoji">🤝</div><h3>Pelayanan Ramah</h3><p>Mengutamakan pelayanan yang baik dan komunikasi jelas.</p></div>
+</div>
+</section>
+
+<section id="galeri">
+<h2>Galeri Layanan</h2>
+<p>Ilustrasi kendaraan dan pekerjaan layanan kami.</p>
+<div class="gallery">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600" alt="Ilustrasi kendaraan layanan">
+<h3>Kendaraan Layanan</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600" alt="Peralatan pekerjaan pipa">
+<h3>Peralatan Pipa</h3>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=600" alt="Ilustrasi pekerjaan saluran air">
+<h3>Pekerjaan Saluran Air</h3>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Area Pelayanan</h2>
+<p>Kami melayani wilayah:</p>
+<div class="areas">
+<div class="card">📍 Tasikmalaya</div>
+<div class="card">📍 Ciamis</div>
+<div class="card">📍 Banjar</div>
+<div class="card">📍 Pangandaran</div>
+</div>
+</section>
+
+<section class="contact" id="kontak">
+<h2>Butuh Bantuan Sekarang?</h2>
+<p>Jangan biarkan WC atau saluran mampet mengganggu aktivitas Anda.</p>
+<p><b>Saluran Mampet Lancar Abadi</b></p>
+<p>WhatsApp: 0857-2179-0369</p>
+<p>Pelayanan 24 Jam</p>
+<a class="btn" href="https://wa.me/6285721790369?text=Halo%2C%20saya%20ingin%20memesan%20jasa%20Lancar%20Abadi.">HUBUNGI VIA WHATSAPP</a>
+</section>
+
+<footer>
+© 2026 Saluran Mampet Lancar Abadi. Semua Hak Dilindungi.
+</footer>
+
+<a class="float" href="https://wa.me/6285721790369?text=Halo%20Lancar%20Abadi%2C%20saya%20butuh%20bantuan.">☏ WhatsApp</a>
+</body>
+</html>
